@@ -71,7 +71,7 @@
   <text x="56" y="397" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
     <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;1;0.72;0.72"/>GNOME eXtension Toolkit</text>
   <text x="56" y="417" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
-    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;1;0.72;0.72"/>recursive dev checklist</text>
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;1;0.72;0.72"/>recursive development checklist</text>
 </g>
 <g>
   <rect x="311" y="304" width="257" height="148" rx="14">
@@ -83,15 +83,15 @@
   <text x="327" y="397" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
     <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;0.72;1;0.72"/>Academic Writing Assistant</text>
   <text x="327" y="417" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
-    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;0.72;1;0.72"/>undergrad-level assignments</text>
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;0.72;1;0.72"/>undergraduate-level assignments</text>
 </g>
 <g>
   <rect x="582" y="304" width="257" height="148" rx="14">
     <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#14141F;#14141F;#14141F;#14141F;#14141F;#14141F;#1D1D30"/>
   </rect>
-  <text x="598" y="331" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">07</text>
+  <text x="598" y="331" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">--</text>
   <text x="598" y="366" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#A3E635">
-    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#A3E635"/>X99</text>
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#A3E635"/>X99 (GitCore)</text>
   <text x="598" y="397" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
     <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;0.72;0.72;1"/>Git Architecture Enforcer</text>
   <text x="598" y="417" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
