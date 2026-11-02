@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="484" viewBox="0 0 880 484" role="img" aria-label="prompt-vault: index of 7 handcrafted system prompts">
+<rect x="0" y="0" width="880" height="484" fill="#0B0B14"/>
+
+<text x="40" y="36" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" letter-spacing="2.5" fill="#575A78">PERSONAL PROMPTS BY ANORAK999</text>
+<text x="40" y="74" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="40" font-weight="800" letter-spacing="-0.5" fill="#F2F2FA">prompt-vault</text>
+<text x="40" y="101" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15.5" fill="#9A9DBE">7 specialized system prompts · token-optimized · one per discipline</text>
+
+<rect x="700" y="48" width="140" height="26" rx="13" fill="#16162A" stroke="#24243C"/>
+<text x="770" y="65" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="1" fill="#8F92B5">5 MODEL FORMATS</text>
+
+<rect x="40" y="118" width="800" height="3" rx="1.5" fill="#1D1D30"/>
+<rect x="40" y="118" width="0" height="3" rx="1.5" fill="#6E71A8">
+  <animate attributeName="width" from="0" to="800" dur="15.4s" repeatCount="indefinite"/>
+</rect>
+
+<g>
+  <rect x="40" y="140" width="189" height="148" rx="14">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#1D1D30;#14141F;#14141F;#14141F;#14141F;#14141F;#14141F"/>
+  </rect>
+  <text x="56" y="167" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">01</text>
+  <text x="56" y="202" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#FF3B5C">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#FF3B5C;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6"/>VECNA</text>
+  <text x="56" y="233" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="1;0.72;0.72;0.72;0.72;0.72;0.72"/>Code Efficiency</text>
+  <text x="56" y="253" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="1;0.72;0.72;0.72;0.72;0.72;0.72"/>Auditor</text>
+</g>
+<g>
+  <rect x="243" y="140" width="189" height="148" rx="14">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#14141F;#1D1D30;#14141F;#14141F;#14141F;#14141F;#14141F"/>
+  </rect>
+  <text x="259" y="167" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">02</text>
+  <text x="259" y="202" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#FF8A3D">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#ECECF6;#FF8A3D;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6"/>BLOB</text>
+  <text x="259" y="233" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;1;0.72;0.72;0.72;0.72;0.72"/>Production security</text>
+  <text x="259" y="253" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;1;0.72;0.72;0.72;0.72;0.72"/>auditor</text>
+</g>
+<g>
+  <rect x="446" y="140" width="189" height="148" rx="14">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#14141F;#14141F;#1D1D30;#14141F;#14141F;#14141F;#14141F"/>
+  </rect>
+  <text x="462" y="167" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">03</text>
+  <text x="462" y="202" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#22D3EE">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#ECECF6;#ECECF6;#22D3EE;#ECECF6;#ECECF6;#ECECF6;#ECECF6"/>ZETA</text>
+  <text x="462" y="233" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;1;0.72;0.72;0.72;0.72"/>Prompt Optimizer</text>
+  <text x="462" y="253" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;1;0.72;0.72;0.72;0.72"/>vague → precise</text>
+</g>
+<g>
+  <rect x="649" y="140" width="189" height="148" rx="14">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#14141F;#14141F;#14141F;#1D1D30;#14141F;#14141F;#14141F"/>
+  </rect>
+  <text x="665" y="167" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">04</text>
+  <text x="665" y="202" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#A78BFA">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#ECECF6;#ECECF6;#ECECF6;#A78BFA;#ECECF6;#ECECF6;#ECECF6"/>GENIE</text>
+  <text x="665" y="233" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;1;0.72;0.72;0.72"/>Foundation Architect</text>
+  <text x="665" y="253" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;1;0.72;0.72;0.72"/>scaffolds + agents</text>
+</g>
+<g>
+  <rect x="40" y="304" width="257" height="148" rx="14">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#14141F;#14141F;#14141F;#14141F;#1D1D30;#14141F;#14141F"/>
+  </rect>
+  <text x="56" y="331" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">05</text>
+  <text x="56" y="366" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#34D399">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#ECECF6;#ECECF6;#ECECF6;#ECECF6;#34D399;#ECECF6;#ECECF6"/>GXT</text>
+  <text x="56" y="397" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;1;0.72;0.72"/>GNOME eXtension Toolkit</text>
+  <text x="56" y="417" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;1;0.72;0.72"/>recursive dev checklist</text>
+</g>
+<g>
+  <rect x="311" y="304" width="257" height="148" rx="14">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#14141F;#14141F;#14141F;#14141F;#14141F;#1D1D30;#14141F"/>
+  </rect>
+  <text x="327" y="331" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">06</text>
+  <text x="327" y="366" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#FBBF24">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#FBBF24;#ECECF6"/>WRYT</text>
+  <text x="327" y="397" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;0.72;1;0.72"/>Academic Writing Assistant</text>
+  <text x="327" y="417" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;0.72;1;0.72"/>undergrad-level assignments</text>
+</g>
+<g>
+  <rect x="582" y="304" width="257" height="148" rx="14">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#14141F;#14141F;#14141F;#14141F;#14141F;#14141F;#1D1D30"/>
+  </rect>
+  <text x="598" y="331" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#55587A" opacity="0.9">07</text>
+  <text x="598" y="366" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#A3E635">
+    <animate attributeName="fill" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#ECECF6;#A3E635"/>X99</text>
+  <text x="598" y="397" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;0.72;0.72;1"/>Git Architecture Enforcer</text>
+  <text x="598" y="417" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" fill="#8B8FA8">
+    <animate attributeName="opacity" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="0.72;0.72;0.72;0.72;0.72;0.72;1"/>Four-Tier Branching Strategy</text>
+</g>
+
+<rect x="40" y="140" width="189" height="148" rx="14" fill="none" stroke-width="2" opacity="0.95">
+  <animate attributeName="x" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="40;243;446;649;40;311;582"/>
+  <animate attributeName="y" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="140;140;140;140;304;304;304"/>
+  <animate attributeName="stroke" dur="15.4s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1429;0.2857;0.4286;0.5714;0.7143;0.8571" values="#FF3B5C;#FF8A3D;#22D3EE;#A78BFA;#34D399;#FBBF24;#A3E635"/>
+</rect>
+
+<text x="440" y="472" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#3F3F5C">anorak999 · loops forever</text>
+</svg>

@@ -1,4 +1,6 @@
-# Personal-Prompts-by-anorak999
+# prompt-vault
+
+![prompt-vault — what each prompt does](assets/prompts.svg)
 
 A curated collection of production-grade, multi-LLM system prompts optimized for code intelligence, security auditing, prompt engineering, GNOME extension development, and academic writing. Each prompt is token-optimized and reformatted to match how different AI models were trained to parse instructions.
 
